@@ -11,15 +11,7 @@ function escapeHtml(text) {
     .replaceAll("'", "&#39;");
 }
 
-app.get("/", (req, res) => {
-  res.send("My booking app works!");
-});
-
-// Practice page: /hello?name=Sam
-app.get("/hello", (req, res) => {
-  const name = String(req.query.name || "");
-  res.send("Hello " + escapeHtml(name));
-});
+app.use(express.static("public"));
 
 app.listen(3000, () => {
   console.log("Open http://localhost:3000");
