@@ -7,13 +7,16 @@
 </head>
 <body>
   <h1>Book a time with me</h1>
-  <p>Pick an open time below.</p>
+  <p>Pick a day, then a time. Please book at least 2 days ahead. All times are Toronto time.</p>
+  <div id="days"></div>
   <div id="times"></div>
 
   <form id="booking" hidden>
     <h2 id="picked"></h2>
-    <label>Name <input name="name" required></label>
+    <label>First name <input name="first_name" required></label>
+    <label>Last name <input name="last_name" required></label>
     <label>Email <input name="email" type="email" required></label>
+    <label>Phone <input name="phone" type="tel" required></label>
     <button>Book this time</button>
   </form>
 
