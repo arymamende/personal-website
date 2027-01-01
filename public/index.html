@@ -9,6 +9,14 @@
   <h1>Book a time with me</h1>
   <p>Pick an open time below.</p>
   <div id="times"></div>
+
+  <form id="booking" hidden>
+    <h2 id="picked"></h2>
+    <label>Name <input name="name" required></label>
+    <label>Email <input name="email" type="email" required></label>
+    <button>Book this time</button>
+  </form>
+
   <script src="book.js"></script>
 </body>
 </html>
